@@ -1,0 +1,110 @@
+{
+  "python": {
+    "courses": [
+      {"name": "Python for Everybody Specialization", "platform": "Coursera / University of Michigan", "url": "https://www.coursera.org/specializations/python", "level": "Beginner", "hours": "30h"},
+      {"name": "Complete Python Bootcamp From Zero to Hero", "platform": "Udemy", "url": "https://www.udemy.com/course/complete-python-bootcamp/", "level": "Beginner to Intermediate", "hours": "22h"}
+    ],
+    "certifications": ["PCEP – Certified Entry-Level Python Programmer", "PCAP – Certified Associate in Python Programming"],
+    "category": "Programming Languages"
+  },
+  "machine learning": {
+    "courses": [
+      {"name": "Machine Learning Specialization", "platform": "Coursera / DeepLearning.AI & Stanford", "url": "https://www.coursera.org/specializations/machine-learning-introduction", "level": "Intermediate", "hours": "60h"},
+      {"name": "Machine Learning A-Z: AI, Python & R", "platform": "Udemy", "url": "https://www.udemy.com/course/machinelearning/", "level": "Beginner to Advanced", "hours": "44h"}
+    ],
+    "certifications": ["AWS Certified Machine Learning – Specialty", "Google Cloud Professional Machine Learning Engineer"],
+    "category": "AI & Data Science"
+  },
+  "nlp": {
+    "courses": [
+      {"name": "Natural Language Processing Specialization", "platform": "Coursera / DeepLearning.AI", "url": "https://www.coursera.org/specializations/natural-language-processing", "level": "Advanced", "hours": "50h"},
+      {"name": "Hugging Face NLP Course", "platform": "Hugging Face (Free)", "url": "https://huggingface.co/learn/nlp-course", "level": "Intermediate", "hours": "25h"}
+    ],
+    "certifications": ["TensorFlow Developer Certificate", "Databricks Certified Generative AI Engineer"],
+    "category": "AI & Data Science"
+  },
+  "deep learning": {
+    "courses": [
+      {"name": "Deep Learning Specialization", "platform": "Coursera / DeepLearning.AI", "url": "https://www.coursera.org/specializations/deep-learning", "level": "Advanced", "hours": "80h"},
+      {"name": "Practical Deep Learning for Coders", "platform": "fast.ai (Free)", "url": "https://course.fast.ai/", "level": "Intermediate", "hours": "40h"}
+    ],
+    "certifications": ["NVIDIA Deep Learning Institute Certificate", "TensorFlow Developer Certificate"],
+    "category": "AI & Data Science"
+  },
+  "pytorch": {
+    "courses": [
+      {"name": "Deep Neural Networks with PyTorch", "platform": "Coursera / IBM", "url": "https://www.coursera.org/learn/deep-neural-networks-with-pytorch", "level": "Intermediate", "hours": "30h"},
+      {"name": "PyTorch for Deep Learning Bootcamp", "platform": "Udemy", "url": "https://www.udemy.com/course/pytorch-for-deep-learning/", "level": "Intermediate", "hours": "26h"}
+    ],
+    "certifications": ["Linux Foundation PyTorch Associate"],
+    "category": "AI Frameworks"
+  },
+  "tensorflow": {
+    "courses": [
+      {"name": "DeepLearning.AI TensorFlow Developer Professional Certificate", "platform": "Coursera", "url": "https://www.coursera.org/professional-certificates/tensorflow-in-practice", "level": "Intermediate", "hours": "45h"}
+    ],
+    "certifications": ["Google TensorFlow Developer Certificate"],
+    "category": "AI Frameworks"
+  },
+  "docker": {
+    "courses": [
+      {"name": "Docker & Kubernetes: The Practical Guide", "platform": "Udemy / Academind", "url": "https://www.udemy.com/course/docker-kubernetes-the-practical-guide/", "level": "Intermediate", "hours": "24h"},
+      {"name": "Docker for Developers", "platform": "freeCodeCamp", "url": "https://www.freecodecamp.org/news/docker-training-course-for-beginners/", "level": "Beginner", "hours": "4h"}
+    ],
+    "certifications": ["Docker Certified Associate (DCA)"],
+    "category": "Cloud & DevOps"
+  },
+  "kubernetes": {
+    "courses": [
+      {"name": "Certified Kubernetes Administrator (CKA) with Practice Tests", "platform": "Udemy / Mumshad Mannambeth", "url": "https://www.udemy.com/course/certified-kubernetes-administrator-with-practice-tests/", "level": "Advanced", "hours": "23h"}
+    ],
+    "certifications": ["Certified Kubernetes Administrator (CKA)", "Certified Kubernetes Application Developer (CKAD)"],
+    "category": "Cloud & DevOps"
+  },
+  "aws": {
+    "courses": [
+      {"name": "AWS Certified Solutions Architect - Associate", "platform": "Udemy / Stephane Maarek", "url": "https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/", "level": "Intermediate", "hours": "27h"},
+      {"name": "AWS Cloud Practitioner Essentials", "platform": "AWS Skill Builder (Free)", "url": "https://explore.skillbuilder.aws/", "level": "Beginner", "hours": "6h"}
+    ],
+    "certifications": ["AWS Certified Solutions Architect – Associate", "AWS Certified Cloud Practitioner"],
+    "category": "Cloud & DevOps"
+  },
+  "sql": {
+    "courses": [
+      {"name": "The Complete SQL Bootcamp", "platform": "Udemy / Jose Portilla", "url": "https://www.udemy.com/course/the-complete-sql-bootcamp/", "level": "Beginner", "hours": "9h"},
+      {"name": "SQL for Data Science", "platform": "Coursera / UC Davis", "url": "https://www.coursera.org/learn/sql-for-data-science", "level": "Beginner", "hours": "14h"}
+    ],
+    "certifications": ["Oracle Database SQL Certified Associate", "Microsoft Certified: Azure Data Fundamentals (DP-900)"],
+    "category": "Databases"
+  },
+  "react": {
+    "courses": [
+      {"name": "React - The Complete Guide (incl. Next.js, Redux)", "platform": "Udemy / Maximilian Schwarzmüller", "url": "https://www.udemy.com/course/react-the-complete-guide-incl-redux/", "level": "Intermediate", "hours": "48h"},
+      {"name": "Meta Front-End Developer Professional Certificate", "platform": "Coursera / Meta", "url": "https://www.coursera.org/professional-certificates/meta-front-end-developer", "level": "Beginner to Intermediate", "hours": "70h"}
+    ],
+    "certifications": ["Meta Certified Front-End Developer"],
+    "category": "Web Development"
+  },
+  "git": {
+    "courses": [
+      {"name": "Git & GitHub Crash Course", "platform": "freeCodeCamp", "url": "https://www.freecodecamp.org/news/learn-git-and-github-crash-course/", "level": "Beginner", "hours": "2h"},
+      {"name": "Version Control with Git", "platform": "Coursera / Atlassian", "url": "https://www.coursera.org/learn/version-control-with-git", "level": "Beginner", "hours": "13h"}
+    ],
+    "certifications": ["GitHub Foundations Certification"],
+    "category": "Tools & Practices"
+  },
+  "spark": {
+    "courses": [
+      {"name": "Taming Big Data with Apache Spark and Python - Hands On!", "platform": "Udemy / Frank Kane", "url": "https://www.udemy.com/course/taming-big-data-with-apache-spark-hands-on/", "level": "Intermediate", "hours": "12h"}
+    ],
+    "certifications": ["Databricks Certified Associate Developer for Apache Spark"],
+    "category": "Big Data"
+  },
+  "agile": {
+    "courses": [
+      {"name": "Applied Scrum for Agile Project Management", "platform": "edX / University of Maryland", "url": "https://www.edx.org/course/applied-scrum-for-agile-project-management", "level": "Beginner", "hours": "16h"}
+    ],
+    "certifications": ["Certified ScrumMaster (CSM)", "PMI Agile Certified Practitioner (PMI-ACP)"],
+    "category": "Methodologies"
+  }
+}

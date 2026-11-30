@@ -1,0 +1,60 @@
+{
+  "programming_languages": [
+    "python", "java", "c++", "c#", "c", "javascript", "typescript", "r", "go", "golang",
+    "rust", "ruby", "php", "swift", "kotlin", "scala", "dart", "shell", "bash", "powershell", "perl", "sql"
+  ],
+  "machine_learning_and_ai": [
+    "machine learning", "deep learning", "nlp", "natural language processing", "computer vision",
+    "tensorflow", "pytorch", "keras", "scikit-learn", "xgboost", "lightgbm", "catboost",
+    "huggingface", "transformers", "bert", "sbert", "gpt", "llm", "large language models",
+    "langchain", "llamaindex", "opencv", "spacy", "nltk", "generative ai", "reinforcement learning",
+    "pandas", "numpy", "scipy", "matplotlib", "seaborn", "plotly", "statsmodels"
+  ],
+  "cloud_and_devops": [
+    "aws", "amazon web services", "azure", "google cloud", "gcp", "docker", "kubernetes",
+    "ci/cd", "jenkins", "gitlab ci", "github actions", "terraform", "ansible", "helm",
+    "linux", "unix", "bash", "prometheus", "grafana", "nginx", "apache", "serverless",
+    "lambda", "cloudformation", "ec2", "s3", "ecs", "eks", "microservices"
+  ],
+  "databases_and_big_data": [
+    "sql", "mysql", "postgresql", "postgres", "mongodb", "redis", "cassandra", "dynamodb",
+    "oracle", "sql server", "sqlite", "elasticsearch", "neo4j", "snowflake", "databricks",
+    "spark", "apache spark", "pyspark", "hadoop", "kafka", "apache kafka", "airflow",
+    "dbt", "bigquery", "redshift", "hive"
+  ],
+  "web_and_frameworks": [
+    "react", "react.js", "angular", "vue", "vue.js", "next.js", "node.js", "express", "express.js",
+    "django", "flask", "fastapi", "spring boot", "asp.net", "dotnet", ".net", "html", "html5",
+    "css", "css3", "sass", "tailwind", "bootstrap", "graphql", "rest api", "restful api", "soap",
+    "websockets", "jquery"
+  ],
+  "tools_and_practices": [
+    "git", "github", "gitlab", "bitbucket", "jira", "confluence", "agile", "scrum", "kanban",
+    "unit testing", "pytest", "junit", "tdd", "ci/cd", "object-oriented programming", "oop",
+    "system design", "data structures", "algorithms", "design patterns"
+  ],
+  "aliases": {
+    "py": "python",
+    "js": "javascript",
+    "ts": "typescript",
+    "golang": "go",
+    "postgres": "postgresql",
+    "react.js": "react",
+    "reactjs": "react",
+    "vue.js": "vue",
+    "vuejs": "vue",
+    "node": "node.js",
+    "nodejs": "node.js",
+    "k8s": "kubernetes",
+    "tf": "tensorflow",
+    "sk-learn": "scikit-learn",
+    "sklearn": "scikit-learn",
+    "amazon web services": "aws",
+    "google cloud platform": "gcp",
+    "google cloud": "gcp",
+    "ms sql": "sql server",
+    "natural language processing": "nlp",
+    "large language models": "llm",
+    "genai": "generative ai"
+  }
+}

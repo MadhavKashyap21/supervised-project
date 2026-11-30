@@ -1,0 +1,18 @@
+{
+  "soft_skills": [
+    "communication", "written communication", "verbal communication", "leadership",
+    "problem solving", "teamwork", "collaboration", "critical thinking", "time management",
+    "adaptability", "flexibility", "emotional intelligence", "conflict resolution",
+    "negotiation", "presentation skills", "work ethic", "attention to detail",
+    "decision making", "creativity", "interpersonal skills", "project management",
+    "mentorship", "coaching", "client management", "stakeholder management"
+  ],
+  "aliases": {
+    "team player": "teamwork",
+    "problem-solver": "problem solving",
+    "problem solver": "problem solving",
+    "lead": "leadership",
+    "collaborative": "collaboration",
+    "time-management": "time management"
+  }
+}

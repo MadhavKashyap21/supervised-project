@@ -1,0 +1,99 @@
+{
+  "model": "RandomForestClassifier",
+  "target": "label_strength",
+  "target_interpretation": "heuristic label proxy; not an observed hiring outcome",
+  "features": [
+    "semantic_score",
+    "skill_score",
+    "position_score",
+    "category_score",
+    "experience_score",
+    "education_score"
+  ],
+  "excluded_leakage_fields": [
+    "final_score",
+    "raw_score",
+    "candidate_rank",
+    "candidate_rank_pct"
+  ],
+  "split": "GroupShuffleSplit by candidate_id (80/20)",
+  "random_state": 42,
+  "train_rows": 98143,
+  "test_rows": 24417,
+  "train_candidates": 7625,
+  "test_candidates": 1907,
+  "candidate_overlap": 0,
+  "class_order": [
+    "medium_positive",
+    "strong_positive",
+    "weak_positive"
+  ],
+  "test_class_counts": {
+    "medium_positive": 14119,
+    "weak_positive": 10160,
+    "strong_positive": 138
+  },
+  "accuracy": 0.9012982757914568,
+  "balanced_accuracy": 0.8963970527872437,
+  "macro_f1": 0.8995225891276976,
+  "weighted_f1": 0.9013162621180173,
+  "log_loss": 0.23906222799494678,
+  "classification_report": {
+    "medium_positive": {
+      "precision": 0.915419002341588,
+      "recall": 0.9137332672285573,
+      "f1-score": 0.9145753580036864,
+      "support": 14119.0
+    },
+    "strong_positive": {
+      "precision": 0.9111111111111111,
+      "recall": 0.8913043478260869,
+      "f1-score": 0.9010989010989011,
+      "support": 138.0
+    },
+    "weak_positive": {
+      "precision": 0.8816370595740505,
+      "recall": 0.8841535433070866,
+      "f1-score": 0.8828935082805052,
+      "support": 10160.0
+    },
+    "accuracy": 0.9012982757914568,
+    "macro avg": {
+      "precision": 0.9027223910089166,
+      "recall": 0.8963970527872437,
+      "f1-score": 0.8995225891276976,
+      "support": 24417.0
+    },
+    "weighted avg": {
+      "precision": 0.9013378692167984,
+      "recall": 0.9012982757914568,
+      "f1-score": 0.9013162621180173,
+      "support": 24417.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      12901,
+      12,
+      1206
+    ],
+    [
+      15,
+      123,
+      0
+    ],
+    [
+      1177,
+      0,
+      8983
+    ]
+  ],
+  "feature_importance": {
+    "skill_score": 0.39360427691185995,
+    "position_score": 0.29071073257351193,
+    "experience_score": 0.11567517081782643,
+    "semantic_score": 0.09867932126760143,
+    "category_score": 0.06696770284748976,
+    "education_score": 0.03436279558171049
+  }
+}

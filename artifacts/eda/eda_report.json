@@ -1,0 +1,278 @@
+{
+  "cv.csv": {
+    "rows": 9544,
+    "columns": 7,
+    "column_names": [
+      "candidate_id",
+      "resume_text",
+      "clean_skills",
+      "education_text",
+      "experience_text",
+      "years_experience",
+      "inferred_category"
+    ],
+    "missing_cells": 0,
+    "missing_pct_by_column": {
+      "candidate_id": 0.0,
+      "resume_text": 0.0,
+      "clean_skills": 0.0,
+      "education_text": 0.0,
+      "experience_text": 0.0,
+      "years_experience": 0.0,
+      "inferred_category": 0.0
+    },
+    "duplicate_rows": 0,
+    "numeric_summary": {
+      "years_experience": {
+        "count": 9544.0,
+        "mean": 5.5451,
+        "std": 4.4047,
+        "min": 0.0,
+        "25%": 3.0,
+        "50%": 5.0,
+        "75%": 8.0,
+        "max": 31.0
+      }
+    }
+  },
+  "job.csv": {
+    "rows": 1167,
+    "columns": 7,
+    "column_names": [
+      "job_id",
+      "job_title",
+      "category",
+      "job_description",
+      "clean_skills",
+      "education_text",
+      "years_required"
+    ],
+    "missing_cells": 0,
+    "missing_pct_by_column": {
+      "job_id": 0.0,
+      "job_title": 0.0,
+      "category": 0.0,
+      "job_description": 0.0,
+      "clean_skills": 0.0,
+      "education_text": 0.0,
+      "years_required": 0.0
+    },
+    "duplicate_rows": 0,
+    "numeric_summary": {
+      "job_id": {
+        "count": 1167.0,
+        "mean": 3899002261.0617,
+        "std": 11781230.9124,
+        "min": 3651735073.0,
+        "25%": 3895206177.5,
+        "50%": 3901982681.0,
+        "75%": 3904505391.5,
+        "max": 3906267195.0
+      },
+      "years_required": {
+        "count": 1167.0,
+        "mean": 14.301,
+        "std": 12.6266,
+        "min": 0.0,
+        "25%": 4.0,
+        "50%": 10.0,
+        "75%": 25.0,
+        "max": 40.0
+      }
+    }
+  },
+  "matches.csv": {
+    "rows": 122560,
+    "columns": 13,
+    "column_names": [
+      "candidate_id",
+      "job_id",
+      "final_score",
+      "raw_score",
+      "label_strength",
+      "semantic_score",
+      "skill_score",
+      "position_score",
+      "category_score",
+      "experience_score",
+      "education_score",
+      "candidate_rank",
+      "candidate_rank_pct"
+    ],
+    "missing_cells": 0,
+    "missing_pct_by_column": {
+      "candidate_id": 0.0,
+      "job_id": 0.0,
+      "final_score": 0.0,
+      "raw_score": 0.0,
+      "label_strength": 0.0,
+      "semantic_score": 0.0,
+      "skill_score": 0.0,
+      "position_score": 0.0,
+      "category_score": 0.0,
+      "experience_score": 0.0,
+      "education_score": 0.0,
+      "candidate_rank": 0.0,
+      "candidate_rank_pct": 0.0
+    },
+    "duplicate_rows": 0,
+    "numeric_summary": {
+      "job_id": {
+        "count": 122560.0,
+        "mean": 3898997993.9823,
+        "std": 7788705.1919,
+        "min": 3651735073.0,
+        "25%": 3895200298.0,
+        "50%": 3901939506.0,
+        "75%": 3904357962.0,
+        "max": 3906267195.0
+      },
+      "final_score": {
+        "count": 122560.0,
+        "mean": 0.5857,
+        "std": 0.036,
+        "min": 0.43,
+        "25%": 0.5641,
+        "50%": 0.5868,
+        "75%": 0.6075,
+        "max": 0.7561
+      },
+      "raw_score": {
+        "count": 122560.0,
+        "mean": 0.4359,
+        "std": 0.0371,
+        "min": 0.306,
+        "25%": 0.4138,
+        "50%": 0.4347,
+        "75%": 0.4558,
+        "max": 0.6516
+      },
+      "semantic_score": {
+        "count": 122560.0,
+        "mean": 0.7812,
+        "std": 0.0422,
+        "min": 0.5805,
+        "25%": 0.7554,
+        "50%": 0.7846,
+        "75%": 0.81,
+        "max": 0.9177
+      },
+      "skill_score": {
+        "count": 122560.0,
+        "mean": 0.0581,
+        "std": 0.0756,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0365,
+        "75%": 0.0891,
+        "max": 0.617
+      },
+      "position_score": {
+        "count": 122560.0,
+        "mean": 0.2656,
+        "std": 0.1819,
+        "min": 0.0229,
+        "25%": 0.1419,
+        "50%": 0.1941,
+        "75%": 0.3453,
+        "max": 1.0
+      },
+      "category_score": {
+        "count": 122560.0,
+        "mean": 0.8847,
+        "std": 0.3194,
+        "min": 0.0,
+        "25%": 1.0,
+        "50%": 1.0,
+        "75%": 1.0,
+        "max": 1.0
+      },
+      "experience_score": {
+        "count": 122560.0,
+        "mean": 0.6765,
+        "std": 0.35,
+        "min": 0.0,
+        "25%": 0.5,
+        "50%": 0.8,
+        "75%": 1.0,
+        "max": 1.0
+      },
+      "education_score": {
+        "count": 122560.0,
+        "mean": 0.8974,
+        "std": 0.2104,
+        "min": 0.3,
+        "25%": 1.0,
+        "50%": 1.0,
+        "75%": 1.0,
+        "max": 1.0
+      },
+      "candidate_rank": {
+        "count": 122560.0,
+        "mean": 9.3571,
+        "std": 7.3389,
+        "min": 1.0,
+        "25%": 4.0,
+        "50%": 8.0,
+        "75%": 13.0,
+        "max": 122.0
+      },
+      "candidate_rank_pct": {
+        "count": 122560.0,
+        "mean": 0.9353,
+        "std": 0.0539,
+        "min": 0.3832,
+        "25%": 0.906,
+        "50%": 0.9436,
+        "75%": 0.9743,
+        "max": 1.0
+      }
+    }
+  },
+  "joins": {
+    "candidate_ids_in_matches_not_cv": 0,
+    "job_ids_in_matches_not_job_file": 0,
+    "unique_candidates_in_matches": 9532,
+    "unique_jobs_in_matches": 1164,
+    "duplicate_candidate_job_pairs": 0
+  },
+  "labels": {
+    "medium_positive": 70636,
+    "weak_positive": 51150,
+    "strong_positive": 774
+  },
+  "label_pct": {
+    "medium_positive": 57.634,
+    "weak_positive": 41.735,
+    "strong_positive": 0.632
+  },
+  "target_score_ranges": {
+    "medium_positive": {
+      "count": 70636,
+      "min": 0.58,
+      "median": 0.6037,
+      "max": 0.68,
+      "mean": 0.6081
+    },
+    "strong_positive": {
+      "count": 774,
+      "min": 0.68,
+      "median": 0.6916,
+      "max": 0.7561,
+      "mean": 0.6963
+    },
+    "weak_positive": {
+      "count": 51150,
+      "min": 0.43,
+      "median": 0.5593,
+      "max": 0.58,
+      "mean": 0.5532
+    }
+  },
+  "warnings": [
+    "label_strength is a heuristic label derived from scoring logic, not an observed hiring outcome.",
+    "final_score, raw_score, candidate_rank, and candidate_rank_pct are excluded from model features to reduce target leakage.",
+    "The feature scores are themselves components of the upstream matching heuristic; model metrics measure proxy-label reproduction only.",
+    "The strong_positive class is rare; inspect per-class recall and macro F1 instead of accuracy alone."
+  ]
+}

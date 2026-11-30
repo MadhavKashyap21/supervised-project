@@ -1,0 +1,14 @@
+[
+  "semantic_score",
+  "skill_score",
+  "position_score",
+  "category_score",
+  "experience_score",
+  "education_score",
+  "raw_score",
+  "skill_x_semantic",
+  "exp_x_edu",
+  "composite_quality",
+  "score_mean",
+  "score_std"
+]
