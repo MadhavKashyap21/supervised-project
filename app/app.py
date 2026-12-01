@@ -298,8 +298,17 @@ if "Match" in page:
             meta = extract_candidate_sections(resume_text)
             mc1, mc2 = st.columns(2)
             with mc1:
-                cand_yrs = st.number_input("Experience (years)", 0.0, 40.0,
-                                           float(meta["years_experience"]), 0.5)
+                cand_yrs_value = float(meta["years_experience"])
+                if not np.isfinite(cand_yrs_value):
+                    cand_yrs_value = 0.0
+                cand_yrs_default = min(40.0, max(0.0, cand_yrs_value))
+                cand_yrs = st.number_input(
+                    "Experience (years)",
+                    min_value=0.0,
+                    max_value=40.0,
+                    value=cand_yrs_default,
+                    step=0.5,
+                )
             with mc2:
                 edu_opts = ["High School", "Associate", "Bachelor's", "Master's", "PhD"]
                 default_edu = meta.get("education_level", "Bachelor's")
@@ -341,7 +350,17 @@ if "Match" in page:
 
         jc1, jc2 = st.columns(2)
         with jc1:
-            req_yrs = st.number_input("Experience required (years)", 0.0, 30.0, float(req_yrs), 0.5)
+            req_yrs_value = float(req_yrs)
+            if not np.isfinite(req_yrs_value):
+                req_yrs_value = 0.0
+            req_yrs_default = min(30.0, max(0.0, req_yrs_value))
+            req_yrs = st.number_input(
+                "Experience required (years)",
+                min_value=0.0,
+                max_value=30.0,
+                value=req_yrs_default,
+                step=0.5,
+            )
         with jc2:
             edu_opts = ["High School", "Associate", "Bachelor's", "Master's", "PhD"]
             req_edu = st.selectbox("Education required", edu_opts, index=2, key="req_edu")
